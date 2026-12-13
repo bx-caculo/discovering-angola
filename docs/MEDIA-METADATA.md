@@ -1,0 +1,3 @@
+# Media metadata (see `src/data/media-manifest.json`)
+Implemented now: id, originalFile, type, category, title/description/alt (pt+en), tags, country/province/municipality/destination + `locationStatus`, source, author, copyrightOwner, usage, rights, approval, publication, version, uploadDate, provenance (`documentary|ai-generated|ai-enhanced|unknown`), AI record (provider, model, prompt, referenceAssets, humanApproval, commercialUse, visibleWatermark, editing), technical (resolution, aspect, duration, flags), derivative sources, poster/blur, `reviewNote`.
+Unknown values are `null` — never guessed. Current defaults: `rights=owner-authorised-source-unverified`, `approval=draft`, `publication=internal-preview`.

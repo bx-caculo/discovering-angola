@@ -1,0 +1,2437 @@
+{
+ "generatedAt": "2026-12-09",
+ "videos": [
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-DESERT-AI-VIDEO-001-V01",
+   "originalFile": "2026-12-07_17-24-56_Lumina_1.mp4",
+   "type": "video",
+   "category": "DESERT",
+   "title": {
+    "pt": "Dunas ao amanhecer",
+    "en": "Desert dunes at dawn"
+   },
+   "description": {
+    "pt": "Vista aérea sobre dunas de areia dourada.",
+    "en": "Aerial view over golden sand dunes."
+   },
+   "alt": {
+    "pt": "Dunas de areia douradas vistas de cima",
+    "en": "Aerial golden sand dunes"
+   },
+   "tags": [
+    "desert",
+    "ai-generated",
+    "angola"
+   ],
+   "provenance": "ai-generated",
+   "ai": {
+    "provider": "Lumina",
+    "model": null,
+    "prompt": null,
+    "referenceAssets": [],
+    "humanApproval": false,
+    "commercialUse": null,
+    "visibleWatermark": true,
+    "editing": [
+     "audio-stripped",
+     "re-encoded",
+     "poster-extracted"
+    ]
+   },
+   "reviewNote": "Possível Namibe — confirmar.",
+   "technical": {
+    "originalResolution": "854x480",
+    "aspectRatio": "427:240",
+    "durationSec": 4.04,
+    "fps": 24,
+    "originalCodec": "h264",
+    "lowResolutionForFullscreen": true
+   },
+   "sources": {
+    "desktop": [
+     {
+      "src": "/media/videos/DA-ANGOLA-DESERT-AI-VIDEO-001-V01/desktop.webm",
+      "type": "video/webm",
+      "bytes": 57590
+     },
+     {
+      "src": "/media/videos/DA-ANGOLA-DESERT-AI-VIDEO-001-V01/desktop.mp4",
+      "type": "video/mp4",
+      "bytes": 204665
+     }
+    ],
+    "mobile": [
+     {
+      "src": "/media/videos/DA-ANGOLA-DESERT-AI-VIDEO-001-V01/mobile.mp4",
+      "type": "video/mp4",
+      "bytes": 85422
+     }
+    ],
+    "poster": "/media/videos/DA-ANGOLA-DESERT-AI-VIDEO-001-V01/poster.jpg"
+   }
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-WATERFALL-AI-VIDEO-001-V01",
+   "originalFile": "2026-12-08_19-30-53_Lumina_1.mp4",
+   "type": "video",
+   "category": "WATERFALL",
+   "title": {
+    "pt": "Cascata entre a neblina",
+    "en": "Waterfall in the mist"
+   },
+   "description": {
+    "pt": "Grande cascata rodeada de floresta e neblina.",
+    "en": "Large waterfall surrounded by forest and mist."
+   },
+   "alt": {
+    "pt": "Grande cascata com neblina sobre a floresta",
+    "en": "Large waterfall with mist over forest"
+   },
+   "tags": [
+    "waterfall",
+    "ai-generated",
+    "angola"
+   ],
+   "provenance": "ai-generated",
+   "ai": {
+    "provider": "Lumina",
+    "model": null,
+    "prompt": null,
+    "referenceAssets": [],
+    "humanApproval": false,
+    "commercialUse": null,
+    "visibleWatermark": true,
+    "editing": [
+     "audio-stripped",
+     "re-encoded",
+     "poster-extracted"
+    ]
+   },
+   "reviewNote": "Possível Kalandula — confirmar.",
+   "technical": {
+    "originalResolution": "854x480",
+    "aspectRatio": "427:240",
+    "durationSec": 4.04,
+    "fps": 24,
+    "originalCodec": "h264",
+    "lowResolutionForFullscreen": true
+   },
+   "sources": {
+    "desktop": [
+     {
+      "src": "/media/videos/DA-ANGOLA-WATERFALL-AI-VIDEO-001-V01/desktop.webm",
+      "type": "video/webm",
+      "bytes": 148726
+     },
+     {
+      "src": "/media/videos/DA-ANGOLA-WATERFALL-AI-VIDEO-001-V01/desktop.mp4",
+      "type": "video/mp4",
+      "bytes": 417949
+     }
+    ],
+    "mobile": [
+     {
+      "src": "/media/videos/DA-ANGOLA-WATERFALL-AI-VIDEO-001-V01/mobile.mp4",
+      "type": "video/mp4",
+      "bytes": 154514
+     }
+    ],
+    "poster": "/media/videos/DA-ANGOLA-WATERFALL-AI-VIDEO-001-V01/poster.jpg"
+   }
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-URBAN-AI-VIDEO-001-V01",
+   "originalFile": "2026-12-08_19-32-00_Lumina_1.mp4",
+   "type": "video",
+   "category": "URBAN",
+   "title": {
+    "pt": "Baía urbana ao pôr do sol",
+    "en": "Urban bay at sunset"
+   },
+   "description": {
+    "pt": "Baía com marginal e edifícios ao pôr do sol.",
+    "en": "Bay with waterfront promenade and buildings at sunset."
+   },
+   "alt": {
+    "pt": "Baía urbana com edifícios ao pôr do sol",
+    "en": "Urban bay with skyline at sunset"
+   },
+   "tags": [
+    "urban",
+    "ai-generated",
+    "angola"
+   ],
+   "provenance": "ai-generated",
+   "ai": {
+    "provider": "Lumina",
+    "model": null,
+    "prompt": null,
+    "referenceAssets": [],
+    "humanApproval": false,
+    "commercialUse": null,
+    "visibleWatermark": true,
+    "editing": [
+     "audio-stripped",
+     "re-encoded",
+     "poster-extracted"
+    ]
+   },
+   "reviewNote": "Possível Baía de Luanda — confirmar.",
+   "technical": {
+    "originalResolution": "854x480",
+    "aspectRatio": "427:240",
+    "durationSec": 4.04,
+    "fps": 24,
+    "originalCodec": "h264",
+    "lowResolutionForFullscreen": true
+   },
+   "sources": {
+    "desktop": [
+     {
+      "src": "/media/videos/DA-ANGOLA-URBAN-AI-VIDEO-001-V01/desktop.webm",
+      "type": "video/webm",
+      "bytes": 304976
+     },
+     {
+      "src": "/media/videos/DA-ANGOLA-URBAN-AI-VIDEO-001-V01/desktop.mp4",
+      "type": "video/mp4",
+      "bytes": 508647
+     }
+    ],
+    "mobile": [
+     {
+      "src": "/media/videos/DA-ANGOLA-URBAN-AI-VIDEO-001-V01/mobile.mp4",
+      "type": "video/mp4",
+      "bytes": 147225
+     }
+    ],
+    "poster": "/media/videos/DA-ANGOLA-URBAN-AI-VIDEO-001-V01/poster.jpg"
+   }
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-COAST-AI-VIDEO-001-V01",
+   "originalFile": "2026-12-08_19-33-44_Lumina_1.mp4",
+   "type": "video",
+   "category": "COAST",
+   "title": {
+    "pt": "Costa e duna",
+    "en": "Coast and dune"
+   },
+   "description": {
+    "pt": "Estrada costeira entre o oceano e uma duna enorme.",
+    "en": "Coastal track between the ocean and a huge dune."
+   },
+   "alt": {
+    "pt": "Jipe numa praia junto a uma duna",
+    "en": "Jeep on a beach beside a dune"
+   },
+   "tags": [
+    "coast",
+    "ai-generated",
+    "angola"
+   ],
+   "provenance": "ai-generated",
+   "ai": {
+    "provider": "Lumina",
+    "model": null,
+    "prompt": null,
+    "referenceAssets": [],
+    "humanApproval": false,
+    "commercialUse": null,
+    "visibleWatermark": true,
+    "editing": [
+     "audio-stripped",
+     "re-encoded",
+     "poster-extracted"
+    ]
+   },
+   "reviewNote": "Possível costa do Namibe — confirmar.",
+   "technical": {
+    "originalResolution": "854x480",
+    "aspectRatio": "427:240",
+    "durationSec": 4.04,
+    "fps": 24,
+    "originalCodec": "h264",
+    "lowResolutionForFullscreen": true
+   },
+   "sources": {
+    "desktop": [
+     {
+      "src": "/media/videos/DA-ANGOLA-COAST-AI-VIDEO-001-V01/desktop.webm",
+      "type": "video/webm",
+      "bytes": 178625
+     },
+     {
+      "src": "/media/videos/DA-ANGOLA-COAST-AI-VIDEO-001-V01/desktop.mp4",
+      "type": "video/mp4",
+      "bytes": 414544
+     }
+    ],
+    "mobile": [
+     {
+      "src": "/media/videos/DA-ANGOLA-COAST-AI-VIDEO-001-V01/mobile.mp4",
+      "type": "video/mp4",
+      "bytes": 200394
+     }
+    ],
+    "poster": "/media/videos/DA-ANGOLA-COAST-AI-VIDEO-001-V01/poster.jpg"
+   }
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-COAST-AI-VIDEO-002-V01",
+   "originalFile": "2026-12-08_19-40-57_Lumina_1.mp4",
+   "type": "video",
+   "category": "COAST",
+   "title": {
+    "pt": "Cidade costeira ao entardecer",
+    "en": "Coastal town at dusk"
+   },
+   "description": {
+    "pt": "Vista aérea de uma cidade costeira junto ao mar.",
+    "en": "Aerial view of a coastal town by the sea."
+   },
+   "alt": {
+    "pt": "Cidade costeira vista de cima",
+    "en": "Coastal town from above"
+   },
+   "tags": [
+    "coast",
+    "ai-generated",
+    "angola"
+   ],
+   "provenance": "ai-generated",
+   "ai": {
+    "provider": "Lumina",
+    "model": null,
+    "prompt": null,
+    "referenceAssets": [],
+    "humanApproval": false,
+    "commercialUse": null,
+    "visibleWatermark": true,
+    "editing": [
+     "audio-stripped",
+     "re-encoded",
+     "poster-extracted"
+    ]
+   },
+   "reviewNote": "Local desconhecido — confirmar.",
+   "technical": {
+    "originalResolution": "854x480",
+    "aspectRatio": "427:240",
+    "durationSec": 4.04,
+    "fps": 24,
+    "originalCodec": "h264",
+    "lowResolutionForFullscreen": true
+   },
+   "sources": {
+    "desktop": [
+     {
+      "src": "/media/videos/DA-ANGOLA-COAST-AI-VIDEO-002-V01/desktop.webm",
+      "type": "video/webm",
+      "bytes": 286558
+     },
+     {
+      "src": "/media/videos/DA-ANGOLA-COAST-AI-VIDEO-002-V01/desktop.mp4",
+      "type": "video/mp4",
+      "bytes": 499025
+     }
+    ],
+    "mobile": [
+     {
+      "src": "/media/videos/DA-ANGOLA-COAST-AI-VIDEO-002-V01/mobile.mp4",
+      "type": "video/mp4",
+      "bytes": 193550
+     }
+    ],
+    "poster": "/media/videos/DA-ANGOLA-COAST-AI-VIDEO-002-V01/poster.jpg"
+   }
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-MOUNTAIN-AI-VIDEO-001-V01",
+   "originalFile": "2026-12-08_19-43-03_Lumina_1.mp4",
+   "type": "video",
+   "category": "MOUNTAIN",
+   "title": {
+    "pt": "Rochas monumentais",
+    "en": "Monumental rocks"
+   },
+   "description": {
+    "pt": "Formações rochosas arredondadas sobre savana.",
+    "en": "Rounded rock formations above savanna."
+   },
+   "alt": {
+    "pt": "Formações rochosas sobre savana verde",
+    "en": "Rock formations above green savanna"
+   },
+   "tags": [
+    "mountain",
+    "ai-generated",
+    "angola"
+   ],
+   "provenance": "ai-generated",
+   "ai": {
+    "provider": "Lumina",
+    "model": null,
+    "prompt": null,
+    "referenceAssets": [],
+    "humanApproval": false,
+    "commercialUse": null,
+    "visibleWatermark": true,
+    "editing": [
+     "audio-stripped",
+     "re-encoded",
+     "poster-extracted"
+    ]
+   },
+   "reviewNote": "Possível Pungo Andongo — confirmar.",
+   "technical": {
+    "originalResolution": "854x480",
+    "aspectRatio": "427:240",
+    "durationSec": 4.04,
+    "fps": 24,
+    "originalCodec": "h264",
+    "lowResolutionForFullscreen": true
+   },
+   "sources": {
+    "desktop": [
+     {
+      "src": "/media/videos/DA-ANGOLA-MOUNTAIN-AI-VIDEO-001-V01/desktop.webm",
+      "type": "video/webm",
+      "bytes": 309474
+     },
+     {
+      "src": "/media/videos/DA-ANGOLA-MOUNTAIN-AI-VIDEO-001-V01/desktop.mp4",
+      "type": "video/mp4",
+      "bytes": 562920
+     }
+    ],
+    "mobile": [
+     {
+      "src": "/media/videos/DA-ANGOLA-MOUNTAIN-AI-VIDEO-001-V01/mobile.mp4",
+      "type": "video/mp4",
+      "bytes": 190679
+     }
+    ],
+    "poster": "/media/videos/DA-ANGOLA-MOUNTAIN-AI-VIDEO-001-V01/poster.jpg"
+   }
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-MOUNTAIN-AI-VIDEO-002-V01",
+   "originalFile": "2026-12-08_19-50-36_Lumina_1.mp4",
+   "type": "video",
+   "category": "MOUNTAIN",
+   "title": {
+    "pt": "Falésias de rocha e vegetação",
+    "en": "Cliffs of rock and greenery"
+   },
+   "description": {
+    "pt": "Falésias de rocha avermelhada cobertas de vegetação.",
+    "en": "Reddish rock cliffs covered in vegetation."
+   },
+   "alt": {
+    "pt": "Falésias rochosas com vegetação",
+    "en": "Rocky cliffs with vegetation"
+   },
+   "tags": [
+    "mountain",
+    "ai-generated",
+    "angola"
+   ],
+   "provenance": "ai-generated",
+   "ai": {
+    "provider": "Lumina",
+    "model": null,
+    "prompt": null,
+    "referenceAssets": [],
+    "humanApproval": false,
+    "commercialUse": null,
+    "visibleWatermark": true,
+    "editing": [
+     "audio-stripped",
+     "re-encoded",
+     "poster-extracted"
+    ]
+   },
+   "reviewNote": "Local desconhecido — confirmar.",
+   "technical": {
+    "originalResolution": "854x480",
+    "aspectRatio": "427:240",
+    "durationSec": 4.04,
+    "fps": 24,
+    "originalCodec": "h264",
+    "lowResolutionForFullscreen": true
+   },
+   "sources": {
+    "desktop": [
+     {
+      "src": "/media/videos/DA-ANGOLA-MOUNTAIN-AI-VIDEO-002-V01/desktop.webm",
+      "type": "video/webm",
+      "bytes": 565341
+     },
+     {
+      "src": "/media/videos/DA-ANGOLA-MOUNTAIN-AI-VIDEO-002-V01/desktop.mp4",
+      "type": "video/mp4",
+      "bytes": 787089
+     }
+    ],
+    "mobile": [
+     {
+      "src": "/media/videos/DA-ANGOLA-MOUNTAIN-AI-VIDEO-002-V01/mobile.mp4",
+      "type": "video/mp4",
+      "bytes": 260719
+     }
+    ],
+    "poster": "/media/videos/DA-ANGOLA-MOUNTAIN-AI-VIDEO-002-V01/poster.jpg"
+   }
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-WATERFALL-AI-VIDEO-002-V01",
+   "originalFile": "PixVerse_V6_Image_Text_540P_Create_an_extraord.mp4",
+   "type": "video",
+   "category": "WATERFALL",
+   "title": {
+    "pt": "Cascata na floresta",
+    "en": "Waterfall in the forest"
+   },
+   "description": {
+    "pt": "Cascata distante com raios de luz sobre a floresta.",
+    "en": "Distant waterfall with light rays over the forest."
+   },
+   "alt": {
+    "pt": "Cascata distante sobre floresta com raios de luz",
+    "en": "Distant waterfall over forest with light rays"
+   },
+   "tags": [
+    "waterfall",
+    "ai-generated",
+    "angola"
+   ],
+   "provenance": "ai-generated",
+   "ai": {
+    "provider": "PixVerse",
+    "model": null,
+    "prompt": null,
+    "referenceAssets": [],
+    "humanApproval": false,
+    "commercialUse": null,
+    "visibleWatermark": false,
+    "editing": [
+     "audio-stripped",
+     "re-encoded",
+     "poster-extracted"
+    ]
+   },
+   "reviewNote": "Local desconhecido — confirmar.",
+   "technical": {
+    "originalResolution": "1024x576",
+    "aspectRatio": "16:9",
+    "durationSec": 5.04,
+    "fps": 24,
+    "originalCodec": "h264",
+    "lowResolutionForFullscreen": true
+   },
+   "sources": {
+    "desktop": [
+     {
+      "src": "/media/videos/DA-ANGOLA-WATERFALL-AI-VIDEO-002-V01/desktop.webm",
+      "type": "video/webm",
+      "bytes": 550538
+     },
+     {
+      "src": "/media/videos/DA-ANGOLA-WATERFALL-AI-VIDEO-002-V01/desktop.mp4",
+      "type": "video/mp4",
+      "bytes": 1232724
+     }
+    ],
+    "mobile": [
+     {
+      "src": "/media/videos/DA-ANGOLA-WATERFALL-AI-VIDEO-002-V01/mobile.mp4",
+      "type": "video/mp4",
+      "bytes": 355491
+     }
+    ],
+    "poster": "/media/videos/DA-ANGOLA-WATERFALL-AI-VIDEO-002-V01/poster.jpg"
+   }
+  }
+ ],
+ "images": [
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-COAST-PHOTO-001-V01",
+   "originalFile": "img-001.jpg",
+   "type": "image",
+   "category": "COAST",
+   "title": {
+    "pt": "Praia vista de cima",
+    "en": "Beach from above"
+   },
+   "description": {
+    "pt": "Onda a rebentar numa praia de areia vista de cima.",
+    "en": "Wave breaking on a sandy beach seen from above."
+   },
+   "alt": {
+    "pt": "Onda a rebentar numa praia de areia vista de cima",
+    "en": "Wave breaking on a sandy beach seen from above"
+   },
+   "tags": [
+    "coast",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1080x1080",
+    "aspectRatio": "1:1",
+    "width": 1080,
+    "height": 1080,
+    "originalBytes": 182215,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 480,
+     "src": "/media/images/DA-ANGOLA-COAST-PHOTO-001-V01-480.webp",
+     "bytes": 31172
+    },
+    {
+     "w": 960,
+     "h": 960,
+     "src": "/media/images/DA-ANGOLA-COAST-PHOTO-001-V01-960.webp",
+     "bytes": 111686
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQABAAA4BaJbACdADGWPUxQAD+8N+AKNmpkw95gas5BENIgDZ3easSPphcAklMC0Ks0FwJfbWLEC/HXhcAzVIW7Ha3cKidcSvKTTAA"
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-HOSPITALITY-PHOTO-001-V01",
+   "originalFile": "img-002.jpg",
+   "type": "image",
+   "category": "HOSPITALITY",
+   "title": {
+    "pt": "Resort à beira-mar",
+    "en": "Seaside resort"
+   },
+   "description": {
+    "pt": "Resort moderno com piscina junto ao mar.",
+    "en": "Modern seaside resort with pool."
+   },
+   "alt": {
+    "pt": "Resort moderno com piscina junto ao mar",
+    "en": "Modern seaside resort with pool"
+   },
+   "tags": [
+    "hospitality",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1391x860",
+    "aspectRatio": "1391:860",
+    "width": 1391,
+    "height": 860,
+    "originalBytes": 205096,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 297,
+     "src": "/media/images/DA-ANGOLA-HOSPITALITY-PHOTO-001-V01-480.webp",
+     "bytes": 27258
+    },
+    {
+     "w": 960,
+     "h": 594,
+     "src": "/media/images/DA-ANGOLA-HOSPITALITY-PHOTO-001-V01-960.webp",
+     "bytes": 88706
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAoAA4BaJQBOgCF45qRGCwAA/u3XsDGwQHAs0iyngMuXMHT+usAwmwZpeEUCkclJpuz3rQaf96XKIcB57SsaVMOsSna9fgA="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-HOSPITALITY-PHOTO-002-V01",
+   "originalFile": "img-003.jpg",
+   "type": "image",
+   "category": "HOSPITALITY",
+   "title": {
+    "pt": "Piscina com esplanada",
+    "en": "Pool with terrace"
+   },
+   "description": {
+    "pt": "Piscina com esplanada coberta.",
+    "en": "Swimming pool with covered terrace."
+   },
+   "alt": {
+    "pt": "Piscina com esplanada coberta",
+    "en": "Swimming pool with covered terrace"
+   },
+   "tags": [
+    "hospitality",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "700x525",
+    "aspectRatio": "4:3",
+    "width": 700,
+    "height": 525,
+    "originalBytes": 38256,
+    "lowResolution": true
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/images/DA-ANGOLA-HOSPITALITY-PHOTO-002-V01-480.webp",
+     "bytes": 13358
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAwAA4BaJaACdAERBeKolAAA96Twhcv1JDuzhegW+bV66Ly4v6JkQNM7Sf3JDZMQ9Dtrla4Dxp79J0AAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-URBAN-PHOTO-001-V01",
+   "originalFile": "img-004.jpg",
+   "type": "image",
+   "category": "URBAN",
+   "title": {
+    "pt": "Baía e cidade ao pôr do sol",
+    "en": "Bay and city at sunset"
+   },
+   "description": {
+    "pt": "Baía com edifícios altos ao pôr do sol.",
+    "en": "Bay with high-rise buildings at sunset."
+   },
+   "alt": {
+    "pt": "Baía com edifícios altos ao pôr do sol",
+    "en": "Bay with high-rise buildings at sunset"
+   },
+   "tags": [
+    "urban",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1536x1024",
+    "aspectRatio": "3:2",
+    "width": 1536,
+    "height": 1024,
+    "originalBytes": 277037,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-URBAN-PHOTO-001-V01-480.webp",
+     "bytes": 27088
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-URBAN-PHOTO-001-V01-960.webp",
+     "bytes": 102264
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAsAA4BaJaACdAD0IP0v1LAAAP6RqXZ9pYwJh+gKQDdFDUIlfpAnzpVzAxDYzFUMeWfWwDo3WDTYAAA="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-GASTRONOMY-PHOTO-001-V01",
+   "originalFile": "img-005.jpg",
+   "type": "image",
+   "category": "GASTRONOMY",
+   "title": {
+    "pt": "Mesa de gastronomia local",
+    "en": "Local dishes"
+   },
+   "description": {
+    "pt": "Pratos de peixe e acompanhamentos numa mesa.",
+    "en": "Fish dishes and sides on a table."
+   },
+   "alt": {
+    "pt": "Pratos de peixe e acompanhamentos numa mesa",
+    "en": "Fish dishes and sides on a table"
+   },
+   "tags": [
+    "gastronomy",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1024x1365",
+    "aspectRatio": "1024:1365",
+    "width": 1024,
+    "height": 1365,
+    "originalBytes": 199490,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-GASTRONOMY-PHOTO-001-V01-480.webp",
+     "bytes": 45150
+    },
+    {
+     "w": 960,
+     "h": 1280,
+     "src": "/media/images/DA-ANGOLA-GASTRONOMY-PHOTO-001-V01-960.webp",
+     "bytes": 130874
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoMABAAA4BaJQBOj+AQXJOEtJYAAP64F144hjXejGQn/T68mtY1DxHsnrh6wTu+dZ4pf4EJPuUyfcxp3s5Ushbysqz3QO5tq9/tjKYrMcAZYpcqv1EUwoHJVsm6gtzwZAAAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-URBAN-PHOTO-002-V01",
+   "originalFile": "img-006.jpg",
+   "type": "image",
+   "category": "URBAN",
+   "title": {
+    "pt": "Península urbana ao pôr do sol",
+    "en": "Urban peninsula at sunset"
+   },
+   "description": {
+    "pt": "Vista aérea de uma península urbana ao pôr do sol.",
+    "en": "Aerial view of an urban peninsula at sunset."
+   },
+   "alt": {
+    "pt": "Vista aérea de uma península urbana ao pôr do sol",
+    "en": "Aerial view of an urban peninsula at sunset"
+   },
+   "tags": [
+    "urban",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "2048x1535",
+    "aspectRatio": "2048:1535",
+    "width": 2048,
+    "height": 1535,
+    "originalBytes": 580790,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/images/DA-ANGOLA-URBAN-PHOTO-002-V01-480.webp",
+     "bytes": 28028
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/images/DA-ANGOLA-URBAN-PHOTO-002-V01-960.webp",
+     "bytes": 104960
+    },
+    {
+     "w": 1600,
+     "h": 1199,
+     "src": "/media/images/DA-ANGOLA-URBAN-PHOTO-002-V01-1600.webp",
+     "bytes": 303934
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAwAA4BaJZgCdAD1cT6u9xd4AAD9nUjiezKbGyXFS2OazMqOFECJtAB36tYOYxyTYwmeNzB1bQN03m3mcwtgSOIbpYXENkdU2hBlLJI8MMBnuQAAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-CULTURE-PHOTO-001-V01",
+   "originalFile": "img-007.jpg",
+   "type": "image",
+   "category": "CULTURE",
+   "title": {
+    "pt": "Mulheres com adornos tradicionais",
+    "en": "Women in traditional adornments"
+   },
+   "description": {
+    "pt": "Grupo de mulheres com colares e adornos coloridos.",
+    "en": "Group of women with colourful necklaces and adornments."
+   },
+   "alt": {
+    "pt": "Grupo de mulheres com colares e adornos coloridos",
+    "en": "Group of women with colourful necklaces and adornments"
+   },
+   "tags": [
+    "culture",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Mostra pessoas identificáveis (possivelmente menores). Consentimento/autorização de imagem por confirmar antes de publicar; considerar substituir.",
+   "technical": {
+    "originalResolution": "1200x1400",
+    "aspectRatio": "6:7",
+    "width": 1200,
+    "height": 1400,
+    "originalBytes": 249096,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 560,
+     "src": "/media/images/DA-ANGOLA-CULTURE-PHOTO-001-V01-480.webp",
+     "bytes": 48214
+    },
+    {
+     "w": 960,
+     "h": 1120,
+     "src": "/media/images/DA-ANGOLA-CULTURE-PHOTO-001-V01-960.webp",
+     "bytes": 123300
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoOABAAA4BaJZgCdADjbKdDowAA4lF8Kh5HOnsif8pXyV5yeoo379tJ2RNs8Dx33bTevKT+3LFcvE8xZj858wx8NxKaBbsSbOUgKQlmiGSSr2JpREYAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-CULTURE-PHOTO-002-V01",
+   "originalFile": "img-008.jpg",
+   "type": "image",
+   "category": "CULTURE",
+   "title": {
+    "pt": "Desfile de dança tradicional",
+    "en": "Traditional dance parade"
+   },
+   "description": {
+    "pt": "Dançarinos em trajes estampados num desfile.",
+    "en": "Dancers in patterned costumes in a parade."
+   },
+   "alt": {
+    "pt": "Dançarinos em trajes estampados num desfile",
+    "en": "Dancers in patterned costumes in a parade"
+   },
+   "tags": [
+    "culture",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Mostra pessoas identificáveis (possivelmente menores). Consentimento/autorização de imagem por confirmar antes de publicar; considerar substituir.",
+   "technical": {
+    "originalResolution": "1288x860",
+    "aspectRatio": "322:215",
+    "width": 1288,
+    "height": 860,
+    "originalBytes": 179241,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-CULTURE-PHOTO-002-V01-480.webp",
+     "bytes": 33626
+    },
+    {
+     "w": 960,
+     "h": 641,
+     "src": "/media/images/DA-ANGOLA-CULTURE-PHOTO-002-V01-960.webp",
+     "bytes": 90888
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJQBOgCG/p3Zvp4AA/eKCzlMS4k9grbFspXVjD0nxnkhgQfh0BGlb1MFUsYv8+qr+SQsfdb/6dCACDF2hQEfvAEWydehUxIAAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-MOUNTAIN-PHOTO-001-V01",
+   "originalFile": "img-009.jpg",
+   "type": "image",
+   "category": "MOUNTAIN",
+   "title": {
+    "pt": "Rochas avermelhadas e vegetação",
+    "en": "Reddish rocks and greenery"
+   },
+   "description": {
+    "pt": "Maciços rochosos avermelhados cobertos de vegetação.",
+    "en": "Reddish rock massifs covered in greenery."
+   },
+   "alt": {
+    "pt": "Maciços rochosos avermelhados cobertos de vegetação",
+    "en": "Reddish rock massifs covered in greenery"
+   },
+   "tags": [
+    "mountain",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "2121x1414",
+    "aspectRatio": "3:2",
+    "width": 2121,
+    "height": 1414,
+    "originalBytes": 672346,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-001-V01-480.webp",
+     "bytes": 46248
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-001-V01-960.webp",
+     "bytes": 171472
+    },
+    {
+     "w": 1600,
+     "h": 1067,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-001-V01-1600.webp",
+     "bytes": 416160
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAsAA4BaJYgCdADyAC2o4AD+W80P8hi861QNn8mo6Yz/8nKfiwXr7wk7ay0nzTTE6lvVoxmZiZjIbzfYtZ41Vp9RwAAA"
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-BRAND-PHOTO-001-V01",
+   "originalFile": "img-010.jpg",
+   "type": "image",
+   "category": "BRAND",
+   "title": {
+    "pt": "Globo terrestre centrado em África",
+    "en": "Globe centred on Africa"
+   },
+   "description": {
+    "pt": "Planeta Terra com África visível.",
+    "en": "Planet Earth with Africa visible."
+   },
+   "alt": {
+    "pt": "Planeta Terra com África visível",
+    "en": "Planet Earth with Africa visible"
+   },
+   "tags": [
+    "brand",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "5350x3210",
+    "aspectRatio": "5:3",
+    "width": 5350,
+    "height": 3210,
+    "originalBytes": 1297217,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 288,
+     "src": "/media/images/DA-ANGOLA-BRAND-PHOTO-001-V01-480.webp",
+     "bytes": 8962
+    },
+    {
+     "w": 960,
+     "h": 576,
+     "src": "/media/images/DA-ANGOLA-BRAND-PHOTO-001-V01-960.webp",
+     "bytes": 34732
+    },
+    {
+     "w": 1600,
+     "h": 960,
+     "src": "/media/images/DA-ANGOLA-BRAND-PHOTO-001-V01-1600.webp",
+     "bytes": 100388
+    },
+    {
+     "w": 2400,
+     "h": 1440,
+     "src": "/media/images/DA-ANGOLA-BRAND-PHOTO-001-V01-2400.webp",
+     "bytes": 222950
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAQAgCdASoQAAoAA4BaJZQC7AEKpNMzEW6AAP73gOVMcRQbOp4nbX3Tn2fEN7WRzzDAmL/OzBjUu7klIgAAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-MOUNTAIN-PHOTO-002-V01",
+   "originalFile": "img-011.jpg",
+   "type": "image",
+   "category": "MOUNTAIN",
+   "title": {
+    "pt": "Falésias ao pôr do sol",
+    "en": "Cliffs at sunset"
+   },
+   "description": {
+    "pt": "Falésias e vale ao pôr do sol.",
+    "en": "Cliffs and valley at sunset."
+   },
+   "alt": {
+    "pt": "Falésias e vale ao pôr do sol",
+    "en": "Cliffs and valley at sunset"
+   },
+   "tags": [
+    "mountain",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1147x860",
+    "aspectRatio": "1147:860",
+    "width": 1147,
+    "height": 860,
+    "originalBytes": 151116,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-002-V01-480.webp",
+     "bytes": 25888
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-002-V01-960.webp",
+     "bytes": 85594
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAwAA4BaJQBOgB08TQY15lzQAPuZk+gCKcDfFo21j731u1n2WgjdEq4jG5oYmgw6jGGJNjr0+thAno1wuRNn6AAAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-WILDLIFE-PHOTO-001-V01",
+   "originalFile": "img-012.jpg",
+   "type": "image",
+   "category": "WILDLIFE",
+   "title": {
+    "pt": "Elefante e zebras",
+    "en": "Elephant and zebras"
+   },
+   "description": {
+    "pt": "Elefante com zebras junto a vegetação.",
+    "en": "Elephant with zebras beside vegetation."
+   },
+   "alt": {
+    "pt": "Elefante com zebras junto a vegetação",
+    "en": "Elephant with zebras beside vegetation"
+   },
+   "tags": [
+    "wildlife",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "480x320",
+    "aspectRatio": "3:2",
+    "width": 480,
+    "height": 320,
+    "originalBytes": 19944,
+    "lowResolution": true
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-WILDLIFE-PHOTO-001-V01-480.webp",
+     "bytes": 20948
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJbACdADOg7tYbRYAAP0AyV7dPsceKi24jxok7aII40/9dx2X7qNgpG8qlT0lyK/XjFlCaUtwX6fcsxZFisax2wLOh9UaJTqc7Itu2JUbGIAA"
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-URBAN-PHOTO-003-V01",
+   "originalFile": "img-013.jpg",
+   "type": "image",
+   "category": "URBAN",
+   "title": {
+    "pt": "Marginal ao pôr do sol",
+    "en": "Waterfront at sunset"
+   },
+   "description": {
+    "pt": "Marginal com palmeiras ao pôr do sol.",
+    "en": "Waterfront promenade with palms at sunset."
+   },
+   "alt": {
+    "pt": "Marginal com palmeiras ao pôr do sol",
+    "en": "Waterfront promenade with palms at sunset"
+   },
+   "tags": [
+    "urban",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "709x432",
+    "aspectRatio": "709:432",
+    "width": 709,
+    "height": 432,
+    "originalBytes": 45997,
+    "lowResolution": true
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 292,
+     "src": "/media/images/DA-ANGOLA-URBAN-PHOTO-003-V01-480.webp",
+     "bytes": 18210
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoQAAoAA4BaJQBOgBKQHv3AAP7AcI2Q5CkXMzofqsal+JD4XiyNPQaYTEwZVAxBfMOteC5DxLxfRdUEVBoAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-MOUNTAIN-PHOTO-003-V01",
+   "originalFile": "img-014.jpg",
+   "type": "image",
+   "category": "MOUNTAIN",
+   "title": {
+    "pt": "Grande rocha de granito",
+    "en": "Large granite rock"
+   },
+   "description": {
+    "pt": "Grande rocha arredondada sobre a vegetação.",
+    "en": "Large rounded rock above vegetation."
+   },
+   "alt": {
+    "pt": "Grande rocha arredondada sobre a vegetação",
+    "en": "Large rounded rock above vegetation"
+   },
+   "tags": [
+    "mountain",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1290x860",
+    "aspectRatio": "3:2",
+    "width": 1290,
+    "height": 860,
+    "originalBytes": 186955,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-003-V01-480.webp",
+     "bytes": 28854
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-003-V01-960.webp",
+     "bytes": 96060
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAsAA4BaJaAAAud9WUMQgAD+55QOJ1UfVnZ8oRyb6hHXycOIgsH8AmiFzCnVUPo43tFwqq37adlI7nj/rxMFAAA="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-EXPERIENCE-PHOTO-001-V01",
+   "originalFile": "img-015.jpg",
+   "type": "image",
+   "category": "EXPERIENCE",
+   "title": {
+    "pt": "Safari em camião",
+    "en": "Safari truck"
+   },
+   "description": {
+    "pt": "Visitantes num camião de safari com bandeira.",
+    "en": "Visitors on a safari truck with a flag."
+   },
+   "alt": {
+    "pt": "Visitantes num camião de safari com bandeira",
+    "en": "Visitors on a safari truck with a flag"
+   },
+   "tags": [
+    "experience",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Mostra pessoas identificáveis (possivelmente menores). Consentimento/autorização de imagem por confirmar antes de publicar; considerar substituir.",
+   "technical": {
+    "originalResolution": "620x400",
+    "aspectRatio": "31:20",
+    "width": 620,
+    "height": 400,
+    "originalBytes": 46079,
+    "lowResolution": true
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 310,
+     "src": "/media/images/DA-ANGOLA-EXPERIENCE-PHOTO-001-V01-480.webp",
+     "bytes": 33338
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAoAA4BaJZgCdAdwB6mfudpAAPzklZNAtYe/EAPBWeN8F2NbjSrmXgcOS+j1HCjTH4GjOUmmmtVWjlk/03N2SM5HOLVe0vAAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-MOUNTAIN-PHOTO-004-V01",
+   "originalFile": "img-016.jpg",
+   "type": "image",
+   "category": "MOUNTAIN",
+   "title": {
+    "pt": "Escarpa com nevoeiro",
+    "en": "Escarpment with fog"
+   },
+   "description": {
+    "pt": "Escarpa de planalto com nevoeiro no vale.",
+    "en": "Plateau escarpment with fog in the valley."
+   },
+   "alt": {
+    "pt": "Escarpa de planalto com nevoeiro no vale",
+    "en": "Plateau escarpment with fog in the valley"
+   },
+   "tags": [
+    "mountain",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1024x1024",
+    "aspectRatio": "1:1",
+    "width": 1024,
+    "height": 1024,
+    "originalBytes": 187736,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 480,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-004-V01-480.webp",
+     "bytes": 37888
+    },
+    {
+     "w": 960,
+     "h": 960,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-004-V01-960.webp",
+     "bytes": 142416
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAQCdASoQABAAA4BaJaACdAD6IB8HIAD+8DtQr7vvlRGFHHat0OJbnZ6ebbUN1VuWde4ddbORWFEZfQxuVpUCN8WKextsyRCoLlsajqsg90G+RrGtbAs4hHk9nAAA"
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-WATERFALL-PHOTO-001-V01",
+   "originalFile": "img-017.jpg",
+   "type": "image",
+   "category": "WATERFALL",
+   "title": {
+    "pt": "Visitantes junto a cascatas",
+    "en": "Visitors by the falls"
+   },
+   "description": {
+    "pt": "Turistas a fotografar cascatas.",
+    "en": "Tourists photographing waterfalls."
+   },
+   "alt": {
+    "pt": "Turistas a fotografar cascatas",
+    "en": "Tourists photographing waterfalls"
+   },
+   "tags": [
+    "waterfall",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1295x971",
+    "aspectRatio": "1295:971",
+    "width": 1295,
+    "height": 971,
+    "originalBytes": 191965,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/images/DA-ANGOLA-WATERFALL-PHOTO-001-V01-480.webp",
+     "bytes": 33364
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/images/DA-ANGOLA-WATERFALL-PHOTO-001-V01-960.webp",
+     "bytes": 103508
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAwAA4BaJYgCdAEPhb+a4zgAAP7GBwqWlvD2BFHeraEgoVij/AmVb+7sZGZUUcYUWjSovpa/J71wn1aXyFOUFNWUtreDjTMCt4Y8nfU9u18RIebMAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-WATERFALL-PHOTO-002-V01",
+   "originalFile": "img-018.jpg",
+   "type": "image",
+   "category": "WATERFALL",
+   "title": {
+    "pt": "Fotógrafo junto a uma cascata",
+    "en": "Photographer by a waterfall"
+   },
+   "description": {
+    "pt": "Pessoa a fotografar uma queda de água de perto.",
+    "en": "Person photographing a waterfall up close."
+   },
+   "alt": {
+    "pt": "Pessoa a fotografar uma queda de água de perto",
+    "en": "Person photographing a waterfall up close"
+   },
+   "tags": [
+    "waterfall",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "669x446",
+    "aspectRatio": "3:2",
+    "width": 669,
+    "height": 446,
+    "originalBytes": 27670,
+    "lowResolution": true
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-WATERFALL-PHOTO-002-V01-480.webp",
+     "bytes": 8502
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAsAA4BaJZwAAsZMZ0ZygAD2vJ2vsL8SLWtclK05q1pHsG5ol96Fdpdg7vkrjf1rrAUjPtcAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-WATERFALL-PHOTO-003-V01",
+   "originalFile": "img-019.jpg",
+   "type": "image",
+   "category": "WATERFALL",
+   "title": {
+    "pt": "Miradouro de cascata",
+    "en": "Waterfall viewpoint"
+   },
+   "description": {
+    "pt": "Visitantes e guia a observar uma cascata.",
+    "en": "Visitors and guide watching a waterfall."
+   },
+   "alt": {
+    "pt": "Visitantes e guia a observar uma cascata",
+    "en": "Visitors and guide watching a waterfall"
+   },
+   "tags": [
+    "waterfall",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1147x860",
+    "aspectRatio": "1147:860",
+    "width": 1147,
+    "height": 860,
+    "originalBytes": 189441,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 360,
+     "src": "/media/images/DA-ANGOLA-WATERFALL-PHOTO-003-V01-480.webp",
+     "bytes": 40976
+    },
+    {
+     "w": 960,
+     "h": 720,
+     "src": "/media/images/DA-ANGOLA-WATERFALL-PHOTO-003-V01-960.webp",
+     "bytes": 121322
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAwAA4BaJZACdAEfJpc/YAD2p/O3iNyxe7nMEBWt/g4Pn6DTIaG3XuUK89C7ekfXq0a6JWXQ5sz3vERVyHKOPsabuWCA+TYgKHDWBGm0xdAA"
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-WATERFALL-PHOTO-004-V01",
+   "originalFile": "img-020.jpg",
+   "type": "image",
+   "category": "WATERFALL",
+   "title": {
+    "pt": "Cascata e rio",
+    "en": "Waterfall and river"
+   },
+   "description": {
+    "pt": "Cascata e rio entre vegetação.",
+    "en": "Waterfall and river among vegetation."
+   },
+   "alt": {
+    "pt": "Cascata e rio entre vegetação",
+    "en": "Waterfall and river among vegetation"
+   },
+   "tags": [
+    "waterfall",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "614x819",
+    "aspectRatio": "614:819",
+    "width": 614,
+    "height": 819,
+    "originalBytes": 143626,
+    "lowResolution": true
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-WATERFALL-PHOTO-004-V01-480.webp",
+     "bytes": 85172
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoMABAAA4BaJbACw7EPDIe5eYQ0AAD+Zt+6KlQ8JfTKhXvhiBnOG0QGzMnxFmR9n+6spFXwtng7XIuqz68yoKOtpPjgKx3JWOBlNxHn12V4ATqnAAA="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-MOUNTAIN-PHOTO-005-V01",
+   "originalFile": "img-021.jpg",
+   "type": "image",
+   "category": "MOUNTAIN",
+   "title": {
+    "pt": "Falésias sobre cidade",
+    "en": "Cliffs above a town"
+   },
+   "description": {
+    "pt": "Vista aérea de falésias sobre uma povoação.",
+    "en": "Aerial view of cliffs above a settlement."
+   },
+   "alt": {
+    "pt": "Vista aérea de falésias sobre uma povoação",
+    "en": "Aerial view of cliffs above a settlement"
+   },
+   "tags": [
+    "mountain",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1000x666",
+    "aspectRatio": "500:333",
+    "width": 1000,
+    "height": 666,
+    "originalBytes": 135450,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-005-V01-480.webp",
+     "bytes": 30150
+    },
+    {
+     "w": 960,
+     "h": 639,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-005-V01-960.webp",
+     "bytes": 111046
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAsAA4BaJZACdADOTaaokAD+tC4g/d/1a8bzwxD2pY3zZk0wlcrBB1T9zDvMLUsNzgHlsXoevx4GFi0AAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-MOUNTAIN-PHOTO-006-V01",
+   "originalFile": "img-022.jpg",
+   "type": "image",
+   "category": "MOUNTAIN",
+   "title": {
+    "pt": "Maciço de rochas e savana",
+    "en": "Rock massif and savanna"
+   },
+   "description": {
+    "pt": "Rochas monumentais sobre savana.",
+    "en": "Monumental rocks above savanna."
+   },
+   "alt": {
+    "pt": "Rochas monumentais sobre savana",
+    "en": "Monumental rocks above savanna"
+   },
+   "tags": [
+    "mountain",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1280x853",
+    "aspectRatio": "1280:853",
+    "width": 1280,
+    "height": 853,
+    "originalBytes": 254580,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-006-V01-480.webp",
+     "bytes": 31268
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-MOUNTAIN-PHOTO-006-V01-960.webp",
+     "bytes": 123960
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJbACdAEegoMb6RTdgAD+tBaSmcUdakvX0SodE0seV0K7PwHcKdHI4pIaqZ4Xj7ogyscALkXDMblfMgblo2AiV7j+rUAAAAA="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-PEOPLE-PHOTO-001-V01",
+   "originalFile": "img-023.jpg",
+   "type": "image",
+   "category": "PEOPLE",
+   "title": {
+    "pt": "Equipa de filmagem",
+    "en": "Film crew at work"
+   },
+   "description": {
+    "pt": "Operador de câmara a filmar numa esplanada.",
+    "en": "Camera operator filming at a café terrace."
+   },
+   "alt": {
+    "pt": "Operador de câmara a filmar numa esplanada",
+    "en": "Camera operator filming at a café terrace"
+   },
+   "tags": [
+    "people",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Mostra pessoas identificáveis (possivelmente menores). Consentimento/autorização de imagem por confirmar antes de publicar; considerar substituir.",
+   "technical": {
+    "originalResolution": "2000x1333",
+    "aspectRatio": "2000:1333",
+    "width": 2000,
+    "height": 1333,
+    "originalBytes": 289321,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-PEOPLE-PHOTO-001-V01-480.webp",
+     "bytes": 25118
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-PEOPLE-PHOTO-001-V01-960.webp",
+     "bytes": 68694
+    },
+    {
+     "w": 1600,
+     "h": 1066,
+     "src": "/media/images/DA-ANGOLA-PEOPLE-PHOTO-001-V01-1600.webp",
+     "bytes": 141882
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADwAQCdASoQAAsAA4BaJbACdADJKfS1jwAA/tgTXdx4XBqEIapAb7A8e7Xqpi4ieiO/K3c9cnPQov3TWvmu0gUc92H87TNje5e0bAaZdH3SS6CxgdjNZHK2N9DcljgAAAA="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-CULTURE-PHOTO-003-V01",
+   "originalFile": "img-024.jpg",
+   "type": "image",
+   "category": "CULTURE",
+   "title": {
+    "pt": "Dançarinos com trajes tradicionais",
+    "en": "Dancers in traditional costume"
+   },
+   "description": {
+    "pt": "Dançarinos com trajes e toucados tradicionais.",
+    "en": "Dancers with traditional costumes and headdresses."
+   },
+   "alt": {
+    "pt": "Dançarinos com trajes e toucados tradicionais",
+    "en": "Dancers with traditional costumes and headdresses"
+   },
+   "tags": [
+    "culture",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Mostra pessoas identificáveis (possivelmente menores). Consentimento/autorização de imagem por confirmar antes de publicar; considerar substituir.",
+   "technical": {
+    "originalResolution": "700x862",
+    "aspectRatio": "350:431",
+    "width": 700,
+    "height": 862,
+    "originalBytes": 136253,
+    "lowResolution": true
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 591,
+     "src": "/media/images/DA-ANGOLA-CULTURE-PHOTO-003-V01-480.webp",
+     "bytes": 67178
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQAgCdASoNABAAA4BaJYgCdADObs/m6IAAAP7FGRze1R64+Pcu4YH7vt+LrcreO5YsNjw/XjL9Exb7kq3YzWc7btHu8cmZTe9mTIiZzQQ431pKKUhVeRLQVd9RAkUEUXC/c8JXBfyPhG9QfpVF+wynR95feQAA"
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-WATERFALL-PHOTO-005-V01",
+   "originalFile": "img-025.jpg",
+   "type": "image",
+   "category": "WATERFALL",
+   "title": {
+    "pt": "Cascata com arco-íris",
+    "en": "Waterfall with rainbow"
+   },
+   "description": {
+    "pt": "Cascata larga com arco-íris e miradouro.",
+    "en": "Wide waterfall with rainbow and viewing platform."
+   },
+   "alt": {
+    "pt": "Cascata larga com arco-íris e miradouro",
+    "en": "Wide waterfall with rainbow and viewing platform"
+   },
+   "tags": [
+    "waterfall",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1536x1024",
+    "aspectRatio": "3:2",
+    "width": 1536,
+    "height": 1024,
+    "originalBytes": 265395,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-WATERFALL-PHOTO-005-V01-480.webp",
+     "bytes": 31472
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-WATERFALL-PHOTO-005-V01-960.webp",
+     "bytes": 105614
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJYwCw7DdjJxpPVNqAAD+7Q6G/RhMHg5o31yBtnPGfMOpdGH7ijE9fuP0SK9hsoA60oVSTcEdJC516t5hJhOVPEtYTAAA"
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-COAST-PHOTO-002-V01",
+   "originalFile": "img-026.jpg",
+   "type": "image",
+   "category": "COAST",
+   "title": {
+    "pt": "Costa de falésias e praia",
+    "en": "Cliff coast and beach"
+   },
+   "description": {
+    "pt": "Praia com falésias vermelhas e mar turquesa.",
+    "en": "Beach with red cliffs and turquoise sea."
+   },
+   "alt": {
+    "pt": "Praia com falésias vermelhas e mar turquesa",
+    "en": "Beach with red cliffs and turquoise sea"
+   },
+   "tags": [
+    "coast",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "2048x1365",
+    "aspectRatio": "2048:1365",
+    "width": 2048,
+    "height": 1365,
+    "originalBytes": 412202,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-COAST-PHOTO-002-V01-480.webp",
+     "bytes": 23334
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-COAST-PHOTO-002-V01-960.webp",
+     "bytes": 80918
+    },
+    {
+     "w": 1600,
+     "h": 1066,
+     "src": "/media/images/DA-ANGOLA-COAST-PHOTO-002-V01-1600.webp",
+     "bytes": 194320
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAsAA4BaJbACdACeFnksIAD+74pP83AWu07It0/xHi0gl+amEzOwfNyDkYrLZ5vxRwe+OFbMXT9fR1NumVmZcz7E/O7F9qYUSgfYAAA="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-COAST-PHOTO-003-V01",
+   "originalFile": "img-027.jpg",
+   "type": "image",
+   "category": "COAST",
+   "title": {
+    "pt": "Praia com palmeiras",
+    "en": "Palm-fringed beach"
+   },
+   "description": {
+    "pt": "Praia com palmeiras e águas turquesa.",
+    "en": "Palm-fringed beach with turquoise water."
+   },
+   "alt": {
+    "pt": "Praia com palmeiras e águas turquesa",
+    "en": "Palm-fringed beach with turquoise water"
+   },
+   "tags": [
+    "coast",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1536x1024",
+    "aspectRatio": "3:2",
+    "width": 1536,
+    "height": 1024,
+    "originalBytes": 269429,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 320,
+     "src": "/media/images/DA-ANGOLA-COAST-PHOTO-003-V01-480.webp",
+     "bytes": 26124
+    },
+    {
+     "w": 960,
+     "h": 640,
+     "src": "/media/images/DA-ANGOLA-COAST-PHOTO-003-V01-960.webp",
+     "bytes": 97628
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQAgCdASoQAAsAA4BaJbACdH8AGAppP5iiIgAA/tc/XNiVLommaTL4DkKSwYdzubWhGCVLPFEhaF1q/s4in3IHJNiX4dUVQzmMq58vSI27CkSQeK8TXPgbLPPAAA=="
+  },
+  {
+   "country": "AO",
+   "province": null,
+   "municipality": null,
+   "destination": null,
+   "locationStatus": "unconfirmed",
+   "source": null,
+   "author": null,
+   "copyrightOwner": null,
+   "language": null,
+   "usage": "Autorizado pelo proprietário do projeto para uso livre (2026-12-09). Fonte e licença originais por verificar.",
+   "rights": "owner-authorised-source-unverified",
+   "approval": "draft",
+   "publication": "internal-preview",
+   "version": 1,
+   "uploadDate": "2026-12-09",
+   "id": "DA-ANGOLA-DESERT-PHOTO-001-V01",
+   "originalFile": "img-028.jpg",
+   "type": "image",
+   "category": "DESERT",
+   "title": {
+    "pt": "Deserto junto ao oceano",
+    "en": "Desert meeting the ocean"
+   },
+   "description": {
+    "pt": "Duna enorme junto ao oceano com veículo na praia.",
+    "en": "Huge dune beside the ocean with a vehicle on the beach."
+   },
+   "alt": {
+    "pt": "Duna enorme junto ao oceano com veículo na praia",
+    "en": "Huge dune beside the ocean with a vehicle on the beach"
+   },
+   "tags": [
+    "desert",
+    "angola"
+   ],
+   "provenance": "unknown",
+   "ai": null,
+   "reviewNote": "Origem (fotografia/IA) e local por confirmar.",
+   "technical": {
+    "originalResolution": "1200x675",
+    "aspectRatio": "16:9",
+    "width": 1200,
+    "height": 675,
+    "originalBytes": 98406,
+    "lowResolution": false
+   },
+   "variants": [
+    {
+     "w": 480,
+     "h": 270,
+     "src": "/media/images/DA-ANGOLA-DESERT-PHOTO-001-V01-480.webp",
+     "bytes": 11514
+    },
+    {
+     "w": 960,
+     "h": 540,
+     "src": "/media/images/DA-ANGOLA-DESERT-PHOTO-001-V01-960.webp",
+     "bytes": 45480
+    }
+   ],
+   "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAkAA4BaJagCdAEDfABI3A4AAP5BOc3cJBh/bkyFqTft2C3bKRNgyGHfrDCJ/o1THCVbaIeaLF5k4AA="
+  }
+ ]
+}
